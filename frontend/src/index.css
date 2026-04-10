@@ -1,0 +1,59 @@
+/* ──────────────────────────────────────────────
+   Design Tokens & Global Reset
+   ────────────────────────────────────────────── */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Brand palette */
+  --color-primary: hsl(230 72% 58%);
+  --color-primary-hover: hsl(230 72% 50%);
+  --color-primary-alpha: hsla(230, 72%, 58%, 0.12);
+
+  /* Neutral palette */
+  --color-bg: hsl(225 14% 95%);
+  --color-surface: #ffffff;
+  --color-border: hsl(220 13% 88%);
+  --color-text: hsl(220 20% 18%);
+  --color-muted: hsl(220 10% 55%);
+
+  /* Semantic */
+  --color-danger: hsl(0 72% 51%);
+
+  /* Elevation */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  /* Shape */
+  --radius: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
